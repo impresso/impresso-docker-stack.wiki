@@ -1,1 +1,1 @@
-Welcome to the impresso-docker-stack wiki!
+* [Release history](https://github.com/impresso/impresso-docker-stack/wiki/Release-history)
