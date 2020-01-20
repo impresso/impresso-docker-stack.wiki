@@ -23,5 +23,5 @@
 4. On production server:
     1. Edit `.env` file and set components versions to corresponding versions
     1. Run `docker-compose pull` to get new images
-    1. Run `docker-compose up` to restart the app
+    1. Run `docker-compose up -d` to restart the app
     1. Verify that the app works via [https://impresso-project.ch/app/](https://impresso-project.ch/app/)
