@@ -8,8 +8,8 @@
     1. Push tags to GitHub: `git push origin --tags`
     1. Build image tagged with version:
         1. E.g. `docker build -t impresso/impresso-frontend:v2.1.0 .`
-        1. Or docker `build -t impresso/impresso-middle-layer:v1.1.0 .`
-        1. Or docker `build -t impresso/impresso-user-admin:v1.0.0 .`
+        1. Or `docker build -t impresso/impresso-middle-layer:v1.1.0 .`
+        1. Or `docker build -t impresso/impresso-user-admin:v1.0.0 .`
     1. Push image to docker hub:
         1. E.g. `docker push impresso/impresso-frontend:v2.1.0`
         1. Or `docker push impresso/impresso-middle-layer:v1.1.0`
