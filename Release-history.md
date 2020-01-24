@@ -1,7 +1,7 @@
 # Production releases
 
 * 24/01/2020
-  * frontend `v2.2.1` (pending)
+  * frontend `v2.2.1`
 
 * 20/01/2020
   * frontend `v2.2.0`
