@@ -1,7 +1,11 @@
 # Production releases
 
+* 05/02/2020 (wip)
+  * frontend `v2.3.0`
+  * middle-layer `v1.3.0`
+
 * 28/01/2020
-  * frontend `v2.2.3` (wip)
+  * frontend `v2.2.3`
 
 * 27/01/2020
   * frontend `v2.2.2`
