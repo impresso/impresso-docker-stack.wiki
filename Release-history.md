@@ -1,12 +1,9 @@
-
-
 # Production releases
-### current .env
-```
-IMPRESSO_MIDDLE_LAYER_TAG=v1.3.0
-IMPRESSO_USER_ADMIN_TAG=v1.1.0
-IMPRESSO_FRONTEND_TAG=v2.3.1
-```
+
+* 10/02/2020 (pending)
+  * frontend `v2.3.2`
+  * middle-layer `v1.3.1`
+
 * 06/02/2020
   * frontend `v2.3.1`
 
