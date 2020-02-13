@@ -2,6 +2,7 @@
 
 * 13/02/2020 (wip)
   * user-admin `v1.2.1` (docker)
+  * middle-layer `v1.3.0`
 
 * 06/02/2020
   * frontend `v2.3.1`
