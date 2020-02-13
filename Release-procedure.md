@@ -1,6 +1,8 @@
 1. Add new release date and versions to be released to [Release history page](https://github.com/impresso/impresso-docker-stack/wiki/Release-history)
 1. In every project to be released (`frontend`, `middle-layer`, `user-admin`):
+    1. checkout `master`, then remove your local `develop` branch. Checkout `develop`so that you have the vey latest version of `develop`...
     1. While in develop branch set new version in `package.json` (if applicable)
+    1. Do `npm install`, commit and push.
     1. Create a pull request `develop -> master`
     1. Merge it
     1. Check out `master`
