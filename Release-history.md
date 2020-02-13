@@ -1,8 +1,8 @@
 # Production releases
 
 * 13/02/2020 (wip)
-  * user-admin `v1.2.1` (docker)
-  * middle-layer `v1.3.1` (docker)
+  * user-admin `v1.2.1`
+  * middle-layer `v1.3.1`
   * frontend `v2.3.2`
 
 * 06/02/2020
