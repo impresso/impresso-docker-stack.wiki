@@ -13,15 +13,15 @@
            
                docker build \
                -t impresso/impresso-frontend:v2.3.2 \
-               --build-arg GIT_BRANCH=$(shell git rev-parse --abbrev-ref HEAD) \
-               --build-arg GIT_REVISION=$(shell git rev-parse --short HEAD) .
+               --build-arg GIT_BRANCH=$(git rev-parse --abbrev-ref HEAD) \
+               --build-arg GIT_REVISION=$(git rev-parse --short HEAD) .
 
         1. for impresso-middle-layer
           
                docker build \
                -t impresso/impresso-middle-layer:v1.3.1 \
-               --build-arg GIT_BRANCH=$(shell git rev-parse --abbrev-ref HEAD) \
-               --build-arg GIT_REVISION=$(shell git rev-parse --short HEAD) .
+               --build-arg GIT_BRANCH=$(git rev-parse --abbrev-ref HEAD) \
+               --build-arg GIT_REVISION=$(git rev-parse --short HEAD) .
 
         1. for impresso-user-admin
 
