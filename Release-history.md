@@ -1,6 +1,7 @@
 # Production releases
 
 * 24/02/2020 (wip)
+  * middle-layer `v1.4.0`
   * frontend `v2.4.0`
 
 * 13/02/2020
