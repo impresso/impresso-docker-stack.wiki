@@ -1,6 +1,7 @@
 # Production releases
 
 * 24/02/2020 (wip)
+  * frontend `v2.4.0`
 
 * 13/02/2020
   * user-admin `v1.2.1`
