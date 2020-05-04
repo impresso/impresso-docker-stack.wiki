@@ -1,6 +1,10 @@
 # Production releases
 
-* 24/02/2020 (wip)
+* 05/05/2020 (covid-19 WIP)
+  * middle-layer `v2.0.0` (05/05/2020, tag pushed)
+  * frontend (wip)
+
+* 24/02/2020
   * middle-layer `v1.4.0`
   * frontend `v2.4.0`
 
