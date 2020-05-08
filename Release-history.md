@@ -1,8 +1,9 @@
 # Production releases
 
-* 05/05/2020 (covid-19 WIP)
-  * middle-layer `v2.0.0` (05/05/2020, tag pushed)
-  * frontend (wip)
+* 07/05/2020 (covid-19 WIP)
+  * middle-layer `v2.0.1`
+  * frontend `v2.5.0`
+  * recsys `0.5.0`
 
 * 24/02/2020
   * middle-layer `v1.4.0`
