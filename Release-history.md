@@ -1,8 +1,8 @@
 # Production releases
 
-* 07/05/2020 (covid-19 WIP)
-  * middle-layer `v2.0.1`
-  * frontend `v2.5.0`
+* 11/05/2020 (covid-19 WIP)
+  * middle-layer `v2.0.2`
+  * frontend `v2.5.1`
   * recsys `0.5.0`
 
 * 24/02/2020
