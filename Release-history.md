@@ -1,5 +1,8 @@
 # Production releases
 
+* 17/05/2020 (hotfix)
+  * frontend `v2.5.2`
+
 * 11/05/2020 (covid-19)
   * middle-layer `v2.0.2`
   * frontend `v2.5.1`
