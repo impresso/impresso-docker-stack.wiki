@@ -1,6 +1,7 @@
 # Production releases
 
-* 17/05/2020 (hotfix) - in progress, testing locally...
+* 17/05/2020 (in progress) - testing locally...
+  * middle-layer `v2.0.3`
   * frontend `v2.5.2`
 
 * 11/05/2020 (covid-19)
