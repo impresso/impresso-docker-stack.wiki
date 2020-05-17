@@ -1,6 +1,6 @@
 # Production releases
 
-* 17/05/2020 (in progress) - testing locally...
+* 17/05/2020 (in progress) - testing locally, completed step 3 of 4
   * middle-layer `v2.0.3`
   * frontend `v2.5.2`
 
