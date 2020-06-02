@@ -1,6 +1,6 @@
 # Production releases
 
-* 02/06/2020 (in progress)
+* 02/06/2020
   * middle-layer `2.1.0`
   * frontend `2.5.3`
 
