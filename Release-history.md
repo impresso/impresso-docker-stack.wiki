@@ -1,6 +1,7 @@
 # Production releases
 * 25/08/2020 **WIP**
   * frontend `2.7.0`
+  * middle-layer `2.2.0`
 
 * 03/06/2020
   * frontend `2.6.0`
