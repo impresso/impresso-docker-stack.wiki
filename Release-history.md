@@ -1,6 +1,13 @@
 # Production releases
-* 16/10/2020 WIP
+
+* 13/03/2022 (preparation)
+  * frontend `2.8.1`
+  * middle-layer `2.3.0`
+  * user-admin `2.0.1`
+
+* 16/10/2020
   * middle-layer `2.2.1`
+
 * 14/10/2020
   * frontend `2.7.1`
 
