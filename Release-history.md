@@ -1,6 +1,6 @@
 # Production releases
 
-* 13/03/2022 (preparation)
+* 14/03/2022
   * frontend `2.8.1`
   * middle-layer `2.3.0`
   * user-admin `2.0.1`
