@@ -1,5 +1,8 @@
 # Production releases
 
+* 13/06/2023
+  * frontend `2.9.4` (hotfix scheduled maintenance)
+
 * 14/03/2022
   * frontend `2.8.1`
   * middle-layer `2.3.0`
