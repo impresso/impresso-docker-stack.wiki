@@ -1,7 +1,7 @@
 # Production releases
 
 * 13/12/2023
-  * frontend `2.9.5` pre upgrade
+  * frontend `2.9.6` (patch v 2.9.6)
   * middle-layer `2.4.0`
   * user-admin `2.1.0`
 * 13/06/2023
