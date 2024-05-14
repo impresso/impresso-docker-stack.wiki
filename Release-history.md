@@ -1,9 +1,9 @@
 # Production releases
 
-* 03/05/2024 (pending)
+* 14/05/2024 (pending)
   * frontend `2.11.0` (still vue2, 2.10 never released)
   * middle-layer `2.5.0` (preparation of public api)
-  * user-admin `2.2.0` (django upgraded)
+  * user-admin `2.2.0` (django upgraded, released 14/05/2024)
 * 13/12/2023
   * frontend `2.9.6` (patch v 2.9.6)
   * middle-layer `2.4.0`
